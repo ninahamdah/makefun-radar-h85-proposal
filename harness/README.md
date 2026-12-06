@@ -10,13 +10,21 @@ resolves from this folder. Requirements: Python 3 + numpy.
 **One path you must set:** `KIT` in `common.py` (and `lab.py`) must point
 at your local copy of the kit (`kit-new`), because the practice cases
 are loaded from `<KIT>/examples/input` and `<KIT>/examples/reference`.
+Edit the `KIT = '...'` line at the top of both files (line 4 in
+`common.py`, line 9 in `lab.py`) before running; nothing else needs
+changing. The scripts' `sys.path` inserts point at the original lab
+paths, which do not exist on another machine — that is harmless.
 
 ## What reproduces what
 
 - `strict85.py` — the strict LOSO-9 table (proposal §4.1): H50-alone sanity
-  (58), winner HZ-grid-per-fold (88), winner HZ-fixed (88), nested
+  (58 — varian 43-fitur + 6000 iterasi, BUKAN H50 gerbang 54), winner
+  HZ-grid-per-fold (88), winner HZ-fixed (88), nested
   weights x lengths (88). Refit per fold: logistic 6000 iters, L2=1.0,
   class weight 5, training stack = the other 8 breakout cases only.
+  Label tegas: H50 gerbang terkunci = 54 (9 lipatan ketat, 21 fitur,
+  1500 iterasi, Yuko seq 6057/6061); angka 58 di sini adalah varian
+  lab-85 lain dan tidak boleh dikutip sebagai H50 gerbang.
 - `strict85b.py` — loose LOSO-12 (dead in training, 90) + nested cap test.
 - `nested_blend.py` — the lane-4 nested M2-if-quiet + H50 blend (not an H85
   row; kept because the proposal cites it). Note: importing this module
