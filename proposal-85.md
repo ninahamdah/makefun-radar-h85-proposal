@@ -295,8 +295,8 @@ at snapshot time. No feature in the 43 separates them reliably.
 
 ## 8. Verification of `main.py`
 
-`main.py` (15,669 B, stdlib only, no network) implements §3 exactly with
-the Final-B weights of §3.2. Verified 2026-12-06 with the kit's official
+`main.py` (15,828 B, stdlib only, no network) implements §3 exactly with
+the Final-B weights of §3.2. Revisi 2026-12-06 ~11:20 WIB (permintaan gerbang Yuko seq 6097): docstring main.py dibetulkan — sebelumnya "fitted on the 12 practice snapshots", kini "Final-B weights — fitted on the 9 breakout snapshots only (dead weeks excluded from training)". Blok bobot tidak berubah (FEATS/W/B/MU/SD identik final_weights_B.json, terverifikasi programatik); sha256 main.py baru `42c3bd6be4a65143bedaf496eb159ebfcf2c372eb01e3f1b1ddafd9ca2285114`. Tidak ada angka, tabel, atau spesifikasi lain yang berubah dalam revisi ini. Verified 2026-12-06 with the kit's official
 checker (`node examples/reference/checker/pack/main.ts`, kit-new):
 
 | case | ex1 | p01 | p02 | p03 | p04 | p05 | p06 | p07 | p08 | p09 | p10 | p11 | p12 |

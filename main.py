@@ -7,7 +7,9 @@ percentiles within the snapshot (strict positions, ties keep snapshot order).
 Dead-week gate: g3 < 1.08 and g77 < 0.07 -> empty list.
 List lengths by platform g3: quiet (<1.28) 2 / normal (<1.48) 5 / viral 10.
 Hazard component: fixed (rho=0.99, s0=0.25, tau=0.10, H=8).
-Logistic: fitted on the 12 practice snapshots (L2=1.0, class weight 5).
+Logistic: Final-B weights — fitted on the 9 breakout snapshots only
+(dead weeks excluded from training; L2=1.0, class weight 5, 6000 iterations).
+Final-A (fit on all 12 snapshots) is a sensitivity only; see final_weights_A.json.
 Stdlib only; deterministic. See proposal-85.md for the full spec and numbers.
 """
 import json, math, os

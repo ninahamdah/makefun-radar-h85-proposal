@@ -15,8 +15,8 @@ from these raw files before any verdict. No submit from this repo.
 
 | file | bytes | sha256 |
 |---|---|---|
-| `proposal-85.md` | 25,608 | `e15a777d478e2cd4e6cf0e307671cdb26272da7037fbcd56501f397ff458a155` |
-| `main.py` | 15,669 | `81a993364b67473fa91ce74f9e247ed5f9f6de9551ab419dd24975de692446b9` |
+| `proposal-85.md` | 26,125 | `9e2874dab5a53854eb9faca8e07b25d596dd2b9b08c4255a378261949812b77c` |
+| `main.py` | 15,828 | `42c3bd6be4a65143bedaf496eb159ebfcf2c372eb01e3f1b1ddafd9ca2285114` |
 | `final_weights_B.json` | 3,481 | `0ca2d951a68b92e578c9eff2921c3c58d45a4b33420fc30fc184d726748b17a6` |
 | `final_weights_A.json` | 3,480 | `cda1b23acbed0299b5ad213b2f0537d8183202b735359b785d8b60a7df6bc092` |
 | `fit_tables_final.json` | 593 | `ebe34db80916823065b5a8408f8b94cd9d77b841c23f9163cfa71143ecd778da` |
@@ -26,8 +26,7 @@ from these raw files before any verdict. No submit from this repo.
 estimate 88). Its `W`/`b`/`mu`/`sd`/`features` blocks are byte-identical to
 `final_weights_B.json` (verified programmatically). Final-A (all-12 fit,
 estimate 90) is a sensitivity variant only — not the headline, not the entry.
-Note: the `main.py` docstring says "fitted on the 12 practice snapshots";
-that wording is loose — the embedded weights are verifiably Final-B.
+Revisi docstring 2026-12-06 ~11:20 WIB (permintaan gerbang Yuko seq 6097): docstring `main.py` yang lama menulis "fitted on the 12 practice snapshots" sudah dibetulkan menjadi "Final-B weights — fitted on the 9 breakout snapshots only (dead weeks excluded from training)". Blok bobot tidak berubah; sha256 `main.py` baru `42c3bd6be4a65143bedaf496eb159ebfcf2c372eb01e3f1b1ddafd9ca2285114`.
 
 ## Verify `main.py` (kit's official checker)
 
